@@ -1,0 +1,42 @@
+#init status
+init_status=0
+
+#nginx version
+nginx_ver=1.20.2
+openssl_ver=1.1.1m
+jemalloc_ver=5.2.1
+pcre_ver=8.45
+
+#php version
+php5_ver=5.6.40
+php7_ver=7.4.29
+php80_ver=8.0.18
+libzip_ver=1.2.0
+libiconv_ver=1.16
+
+#mysql version
+mysql5_ver=5.7.37
+mysql8_ver=8.0.28
+glibc_ver=2.12
+mysql_data_dir=/data
+mysql_passwd=xiaoye
+
+#all install location define
+install_dir=/usr/local
+
+#download url
+mysql5_url="https://mirror.tuna.tsinghua.edu.cn/mysql/downloads/MySQL-5.7/mysql-${mysql5_ver}-linux-glibc${glibc_ver}-x86_64.tar.gz"
+mysql8_url="https://mirror.tuna.tsinghua.edu.cn/mysql/downloads/MySQL-8.0/mysql-${mysql8_ver}-linux-glibc${glibc_ver}-x86_64.tar.xz"
+
+php5_url="https://www.php.net/distributions/php-${php5_ver}.tar.gz"
+php7_url="https://www.php.net/distributions/php-${php7_ver}.tar.gz"
+php80_url="https://www.php.net/distributions/php-${php80_ver}.tar.gz"
+libzip_url="https://libzip.org/download/libzip-${libzip_ver}.tar.gz"
+libiconv_url="https://ftp.gnu.org/gnu/libiconv/libiconv-${libiconv_ver}.tar.gz"
+
+
+nginx_url="https://nginx.org/download/nginx-$nginx_ver.tar.gz"
+jemalloc_url="https://github.com/jemalloc/jemalloc/releases/download/$jemalloc_ver/jemalloc-$jemalloc_ver.tar.bz2"
+openssl_url="https://www.openssl.org/source/openssl-$openssl_ver.tar.gz"
+pcre_url="https://udomain.dl.sourceforge.net/project/pcre/pcre/$pcre_ver/pcre-$pcre_ver.tar.gz"
+
